@@ -1,6 +1,9 @@
 ## Comelin
 All members are both employees and volunteers
 
+### Get login cookies
+> GET https://epiceriedal.comelin.com/admin-login?username=full name&password=p4ssw0rd
+
 ### List employees
 
 Returns data including last log in.
@@ -14,11 +17,14 @@ not useful for us, we need to disable the client
 
 ### List clients
 
-> GET https://epiceriedal.comelin.com/Api/Customers
+> GET https://epiceriedal.comelin.com/admin/customers/list
 
-### Disable client discount
+### Disable client
 
-I think we'll have to remove the client from the group "Membre"
+Remove the client from the group "Membre" (id = 4). Client must always have at least 1 group (default group is id = 1) 
+
+> POST https://epiceriedal.comelin.com/admin/customers/update/groups
+> json data ex : {'Id': 5, 'Groups': [1,4]} 
 
 
 ## Mailchimp 
