@@ -23,8 +23,7 @@ I think we'll have to remove the client from the group "Membre"
 
 ## Mailchimp 
 See https://mailchimp.com/developer/marketing/api/list-member-tags
-### Add or remove member tags
-> POST /lists/{list_id}/members/{subscriber_hash}/tags
+and https://mailchimp.com/developer/marketing/guides/organize-contacts-with-tags/ on adding and removing tags from audience members
 
 
 ## Sagenda
